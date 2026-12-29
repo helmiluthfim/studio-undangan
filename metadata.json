@@ -1,0 +1,6 @@
+{
+  "name": "Studio Undangan",
+  "description": "Editor undangan digital yang menghasilkan berkas HTML, CSS, dan JavaScript murni langsung di peramban.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
